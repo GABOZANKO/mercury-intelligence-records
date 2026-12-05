@@ -1,0 +1,22 @@
+{
+  "model_id_hex": "6d6572637572792d696e74656c2d763100000000000000000000000000000000",
+  "model_version": 1,
+  "decision_day": 20792,
+  "data_as_of": 1796428800,
+  "mode": "shadow",
+  "layer_targets": {
+    "reserve_bps": 2000,
+    "income_bps": 3763,
+    "systematic_bps": 2000,
+    "gold_bps": 1000,
+    "bitcoin_bps": 737,
+    "frontier_bps": 500
+  },
+  "carry_targets": {
+    "btc_bps": 0,
+    "eth_bps": 0,
+    "sol_bps": 715
+  },
+  "inputs_hash": "abc036ba58fcae0b2c99c2e5e45fa270f3b84f3303d4c2fd8599665501ea7c08",
+  "rationale_hash": "894cabc1e73f77904fe478f73170518b25e772eb40af52c47eb3d6e233c10610"
+}
