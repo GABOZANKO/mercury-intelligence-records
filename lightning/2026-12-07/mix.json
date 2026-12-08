@@ -1,0 +1,113 @@
+{
+ "as_of": "2026-12-07",
+ "data_sources": {
+  "funding": "Binance USDT-M fundingRate (fapi.binance.com), OKX funding-rate-history only for logged gaps",
+  "prices": "Binance spot daily klines (api.binance.com), OKX 1Dutc candles only for logged missing days of BTC/ETH/SOL",
+  "tbill": "FRED DTB3 (3-month T-bill), latest published value carried to later days as in the research"
+ },
+ "day_return": null,
+ "fallbacks_used": [],
+ "initial_usd": 10000.0,
+ "inputs": {
+  "A_new_listings_in_universe": [],
+  "A_universe_top25": [
+   "BTC",
+   "ETH",
+   "SOL",
+   "ZEC",
+   "XRP",
+   "BNB",
+   "NEAR",
+   "HYPE",
+   "PEPE",
+   "DOGE",
+   "UNI",
+   "SUI",
+   "TRX",
+   "ENA",
+   "LINK",
+   "ADA",
+   "LTC",
+   "TAO",
+   "AVAX",
+   "STRK",
+   "WLFI",
+   "INJ",
+   "WLD",
+   "ASTER",
+   "AAVE"
+  ],
+  "D": {
+   "BTC": {
+    "close": 47428.06,
+    "funding_payments": 3,
+    "funding_rate_sum": -0.00013294,
+    "high": 48766.96,
+    "low": 45867.57,
+    "open": 46428.48,
+    "source": "binance",
+    "trend_average_50d": 68531.8312
+   },
+   "ETH": {
+    "close": 1442.96,
+    "funding_payments": 3,
+    "funding_rate_sum": -5.577e-05,
+    "high": 1518.35,
+    "low": 1416.83,
+    "open": 1431.97,
+    "source": "binance",
+    "trend_average_50d": 1972.3776
+   },
+   "SOL": {
+    "close": 59.15,
+    "funding_payments": 3,
+    "funding_rate_sum": -2.056e-05,
+    "high": 62.97,
+    "low": 58.94,
+    "open": 61.2,
+    "source": "binance",
+    "trend_average_50d": 82.55
+   }
+  }
+ },
+ "name": "Lightning mix (50% A + 50% D 1x)",
+ "nav_usd": 10000.0,
+ "next_signal": {
+  "A": {
+   "decided_from_closes_through": "2026-12-07",
+   "fills": "at the close of the day before the next Monday (weekly)",
+   "state": "off",
+   "target_weights": {}
+  },
+  "D": {
+   "decided_from_closes_through": "2026-12-07",
+   "fills_at_close_of": "2026-12-07",
+   "state": "short",
+   "target_weights": {
+    "BTC": -0.333333,
+    "ETH": -0.333333,
+    "SOL": -0.333333
+   }
+  }
+ },
+ "portfolio": "mix",
+ "positions": [],
+ "reasons": [],
+ "rules": {
+  "A": {
+   "breadth": 0.7,
+   "ma": 50,
+   "n_alts": 8
+  },
+  "mix_rebalance": "first day of each month at 0.2% on the amount moved",
+  "research": "research/mercury-lightning (PR #11): 50% variant A spot + 50% variant D 1x",
+  "weights": [
+   0.5,
+   0.5
+  ]
+ },
+ "since_start_return": 0.0,
+ "sleeves": {},
+ "start_day": "2026-12-07",
+ "status": "started"
+}

@@ -1,0 +1,146 @@
+{
+ "as_of": "2026-12-07",
+ "cash_usd": 4686.64,
+ "costs_usd_today": 5.3143,
+ "data_sources": {
+  "crypto": "Binance spot daily close (00:00 UTC)",
+  "funds": "Yahoo Finance chart API (adjusted close; unofficial)",
+  "tbill": "FRED DTB3, latest published value carried to later days as in the research"
+ },
+ "day_return": -0.00018376,
+ "fallbacks_used": [],
+ "initial_usd": 10000.0,
+ "inputs": {
+  "first_trading_day": "2026-12-07",
+  "tbill_pct": 4.23,
+  "trend": {
+   "BTC": {
+    "above": false,
+    "average_100d": 73002.8637,
+    "close_adjusted": 47428.06,
+    "eligible": true
+   },
+   "ETH": {
+    "above": false,
+    "average_100d": 2200.3267,
+    "close_adjusted": 1442.96,
+    "eligible": true
+   },
+   "GLD": {
+    "above": false,
+    "average_100d": 379.1645,
+    "close_adjusted": 346.380005,
+    "eligible": true
+   },
+   "GRID": {
+    "above": false,
+    "average_100d": 172.742536,
+    "close_adjusted": 156.759995,
+    "eligible": true
+   },
+   "ICLN": {
+    "above": false,
+    "average_100d": 16.8811,
+    "close_adjusted": 14.81,
+    "eligible": true
+   },
+   "IGV": {
+    "above": false,
+    "average_100d": 102.6431,
+    "close_adjusted": 98.760002,
+    "eligible": true
+   },
+   "QQQ": {
+    "above": false,
+    "average_100d": 704.139666,
+    "close_adjusted": 644.159973,
+    "eligible": true
+   },
+   "SKYY": {
+    "above": false,
+    "average_100d": 156.9199,
+    "close_adjusted": 150.649994,
+    "eligible": true
+   },
+   "SMH": {
+    "above": false,
+    "average_100d": 543.497101,
+    "close_adjusted": 423.320007,
+    "eligible": true
+   },
+   "SOL": {
+    "above": false,
+    "average_100d": 91.6445,
+    "close_adjusted": 59.15,
+    "eligible": true
+   },
+   "SOXX": {
+    "above": false,
+    "average_100d": 167.541368,
+    "close_adjusted": 131.860001,
+    "eligible": true
+   },
+   "URA": {
+    "above": false,
+    "average_100d": 38.6154,
+    "close_adjusted": 29.58,
+    "eligible": true
+   },
+   "XLU": {
+    "above": true,
+    "average_100d": 42.781582,
+    "close_adjusted": 44.16,
+    "eligible": true
+   }
+  }
+ },
+ "name": "Lightning AI v2",
+ "nav_usd": 9998.16,
+ "next_signal": {
+  "decided_from_closes_through": "2026-12-07",
+  "fills": "at the close of the next weekly check (first trading day of a week), or at the monthly reset",
+  "state": "partial",
+  "target_weights": {
+   "GLD": 0.46875,
+   "XLU": 0.0625
+  }
+ },
+ "portfolio": "ai-v2",
+ "positions": [
+  {
+   "asset": "GLD",
+   "price_adjusted": 346.380005,
+   "units": 13.5303381912,
+   "value_usd": 4686.64,
+   "weight": 0.46875
+  },
+  {
+   "asset": "XLU",
+   "price_adjusted": 44.16,
+   "units": 14.15047894,
+   "value_usd": 624.89,
+   "weight": 0.0625
+  }
+ ],
+ "reasons": [],
+ "rules": {
+  "costs": "0.10% per side for funds, 0.2% BTC/ETH, 0.3% SOL",
+  "g": 1.0,
+  "ma": 100,
+  "research": "research/mercury-lightning-ai (PR #12), variant 2",
+  "reserve": "gold+tbill",
+  "timing": "signals from closes through the previous trading day, filled at today's close; checked weekly, reset monthly"
+ },
+ "since_start_return": -0.00018376,
+ "start_day": "2026-12-07",
+ "status": "ok",
+ "trade_today": {
+  "decided_from_closes_through": "2026-12-04",
+  "filled_at_close_of": "2026-12-07",
+  "state": "partial",
+  "target_weights": {
+   "GLD": 0.4688,
+   "XLU": 0.0625
+  }
+ }
+}

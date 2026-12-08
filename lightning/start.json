@@ -1,0 +1,27 @@
+{
+ "initial_usd": 10000.0,
+ "note": "Paper portfolios only. Lightning's first fill is at the close of start_day; AI v2 starts on the first US trading day on or after it.",
+ "parameters": {
+  "ai_v2": {
+   "g": 1.0,
+   "ma": 100,
+   "reserve": "gold+tbill"
+  },
+  "lightning_A": {
+   "breadth": 0.7,
+   "ma": 50,
+   "n_alts": 8
+  },
+  "lightning_D": {
+   "lev": 1.0,
+   "ma": 50,
+   "schedule": "daily"
+  },
+  "mix_weights": [
+   0.5,
+   0.5
+  ]
+ },
+ "start_day": "2026-12-07",
+ "warmup_start": "2025-07-25"
+}
