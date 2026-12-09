@@ -1,0 +1,17 @@
+{
+ "initial_usd": 10000.0,
+ "note": "Paper portfolio only. Lightning AI v3 = the AI v2 rule with a JUDGMENT reserve (40% GLD / 40% T-bill / 20% XLE), fixed by hand and not selected by any backtest. It starts on the first US trading day on or after start_day.",
+ "parameters": {
+  "g": 1.0,
+  "ma": 100,
+  "reserve": "judgment",
+  "reserve_weights": {
+   "GLD": 0.4,
+   "XLE": 0.2,
+   "tbill": 0.4
+  }
+ },
+ "portfolio": "ai-v3",
+ "start_day": "2026-12-08",
+ "warmup_start": "2025-07-25"
+}
