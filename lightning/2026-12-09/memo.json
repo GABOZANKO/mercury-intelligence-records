@@ -1,0 +1,9 @@
+{
+ "cluster": "devnet",
+ "day": "2026-12-09",
+ "manifest_sha256": "da391d489acb376e4d003c5c42d3922c6047e6643a68d7819ea16fec851616fc",
+ "memo": "mercury-lightning-shadow v1 2026-12-09 manifest sha256 da391d489acb376e4d003c5c42d3922c6047e6643a68d7819ea16fec851616fc",
+ "signature": "3rU4J2e58mCrxSjJtj3CYwts8D3U2Wv1xLGBkq7KKv11WhH8xDqoToNnLWGnMSEkGat4PqBaET7QmCKuZDwb6Ljv",
+ "signer": "CNv6Uzuory9pRqcbXgjufM6L6ZELpwfHoMc2jpoAB2jH",
+ "explorer": "https://explorer.solana.com/tx/3rU4J2e58mCrxSjJtj3CYwts8D3U2Wv1xLGBkq7KKv11WhH8xDqoToNnLWGnMSEkGat4PqBaET7QmCKuZDwb6Ljv?cluster=devnet"
+}
