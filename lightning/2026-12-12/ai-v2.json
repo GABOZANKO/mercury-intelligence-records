@@ -1,0 +1,25 @@
+{
+ "as_of": "2026-12-12",
+ "data_sources": {
+  "crypto": "Binance spot daily close (00:00 UTC)",
+  "funds": "Yahoo Finance chart API (adjusted close; unofficial)",
+  "tbill": "FRED DTB3, latest published value carried to later days as in the research"
+ },
+ "fallbacks_used": [],
+ "initial_usd": 10000.0,
+ "name": "Lightning AI v2",
+ "portfolio": "ai-v2",
+ "reasons": [
+  "no US trading session on 2026-12-12"
+ ],
+ "rules": {
+  "costs": "0.10% per side for funds, 0.2% BTC/ETH, 0.3% SOL",
+  "g": 1.0,
+  "ma": 100,
+  "research": "research/mercury-lightning-ai (PR #12), variant 2",
+  "reserve": "gold+tbill",
+  "timing": "signals from closes through the previous trading day, filled at today's close; checked weekly, reset monthly"
+ },
+ "start_day": "2026-12-07",
+ "status": "market_closed"
+}
