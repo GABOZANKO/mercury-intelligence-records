@@ -1,0 +1,165 @@
+{
+ "as_of": "2026-12-21",
+ "data_sources": {
+  "funding": "Binance USDT-M fundingRate (fapi.binance.com), OKX funding-rate-history only for logged gaps",
+  "prices": "Binance spot daily klines (api.binance.com), OKX 1Dutc candles only for logged missing days of BTC/ETH/SOL",
+  "tbill": "FRED DTB3 (3-month T-bill), latest published value carried to later days as in the research"
+ },
+ "day_return": 0.01549353,
+ "fallbacks_used": [],
+ "forced_exits_today": [],
+ "initial_usd": 10000.0,
+ "inputs": {
+  "A_new_listings_in_universe": [],
+  "A_universe_top25": [
+   "BTC",
+   "ETH",
+   "SOL",
+   "ZEC",
+   "XRP",
+   "BNB",
+   "NEAR",
+   "HYPE",
+   "PEPE",
+   "DOGE",
+   "ENA",
+   "TRX",
+   "STRK",
+   "UNI",
+   "SUI",
+   "LTC",
+   "ADA",
+   "LINK",
+   "EDEN",
+   "TAO",
+   "WLFI",
+   "WLD",
+   "ANTB",
+   "TRUMP",
+   "INIT"
+  ],
+  "D": {
+   "BTC": {
+    "close": 45047.52,
+    "funding_payments": 3,
+    "funding_rate_sum": 4.801e-05,
+    "high": 46472.66,
+    "low": 44468.0,
+    "open": 46442.96,
+    "source": "binance",
+    "trend_average_50d": 59005.8182
+   },
+   "ETH": {
+    "close": 1487.46,
+    "funding_payments": 3,
+    "funding_rate_sum": 7.984e-05,
+    "high": 1542.78,
+    "low": 1458.39,
+    "open": 1541.57,
+    "source": "binance",
+    "trend_average_50d": 1723.9528
+   },
+   "SOL": {
+    "close": 58.03,
+    "funding_payments": 3,
+    "funding_rate_sum": 0.00011143,
+    "high": 59.52,
+    "low": 56.29,
+    "open": 59.49,
+    "source": "binance",
+    "trend_average_50d": 70.4082
+   }
+  }
+ },
+ "liquidations_today": [],
+ "mix_rebalance_cost_usd_today": 0.0,
+ "name": "Lightning mix (50% A + 50% D 1x)",
+ "nav_usd": 10067.11,
+ "next_signal": {
+  "A": {
+   "decided_from_closes_through": "2026-12-21",
+   "fills": "at the close of the day before the next Monday (weekly)",
+   "state": "off",
+   "target_weights": {}
+  },
+  "D": {
+   "decided_from_closes_through": "2026-12-21",
+   "fills_at_close_of": "2026-12-21",
+   "state": "short",
+   "target_weights": {
+    "BTC": -0.333333,
+    "ETH": -0.333333,
+    "SOL": -0.333333
+   }
+  }
+ },
+ "portfolio": "mix",
+ "positions": [
+  {
+   "coin": "BTC",
+   "kind": "perp",
+   "margin_usd": 1748.32,
+   "notional_usd": -1579.32,
+   "price": 45047.52,
+   "side": "short",
+   "sleeve": "D",
+   "units": -0.0350589456
+  },
+  {
+   "coin": "ETH",
+   "kind": "perp",
+   "margin_usd": 1613.77,
+   "notional_usd": -1714.06,
+   "price": 1487.46,
+   "side": "short",
+   "sleeve": "D",
+   "units": -1.1523380952
+  },
+  {
+   "coin": "SOL",
+   "kind": "perp",
+   "margin_usd": 1696.82,
+   "notional_usd": -1631.29,
+   "price": 58.03,
+   "side": "short",
+   "sleeve": "D",
+   "units": -28.1112050343
+  }
+ ],
+ "reasons": [],
+ "rules": {
+  "A": {
+   "breadth": 0.7,
+   "ma": 50,
+   "n_alts": 8
+  },
+  "mix_rebalance": "first day of each month at 0.2% on the amount moved",
+  "research": "research/mercury-lightning (PR #11): 50% variant A spot + 50% variant D 1x",
+  "weights": [
+   0.5,
+   0.5
+  ]
+ },
+ "since_start_return": 0.00671141,
+ "sleeves": {
+  "A": {
+   "value_usd": 5008.2,
+   "weight": 0.497482
+  },
+  "D": {
+   "value_usd": 5058.91,
+   "weight": 0.502518
+  }
+ },
+ "start_day": "2026-12-07",
+ "status": "ok",
+ "trade_today": {
+  "A": {
+   "decided_from_closes_through": "2026-12-20",
+   "filled_at_close_of": "2026-12-20",
+   "state": "off",
+   "target_weights": {}
+  },
+  "D": null
+ }
+}
