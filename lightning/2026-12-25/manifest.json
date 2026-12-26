@@ -1,0 +1,30 @@
+{
+ "code": {
+  "research/mercury-lightning-ai/ai.py": "793503e0119e4620b97ed48df03d36bc3a5b40bfe83c356a6c29eb35e9f13960",
+  "research/mercury-lightning/lightning.py": "430e1aeb59ae29d2a8eab3bd21fbbcbf7f588d4c23b0c1b4d50209c8d192140c",
+  "research/mercury-lightning/prep.py": "4a74ec45b5713dc08b982c2dd55c47fa908aa606c8a37fd671213cc69a027bcf",
+  "research/mercury-lightning/rules.py": "1b3e41b1d8dfad5a08dc4b2658bde96124729b942245cf465fa1a937951798a7",
+  "services/mercury-lightning-shadow/lightning_shadow/__init__.py": "fa309677b4e7f43230cba5105e7c4befd0180fa77889b46c28eac7882fa54e91",
+  "services/mercury-lightning-shadow/lightning_shadow/__main__.py": "78ea717b206547f614b8bbe46e5f8c682e2987c21a724b693105abde8bac84d9",
+  "services/mercury-lightning-shadow/lightning_shadow/config.py": "cda093af5678eecadee911186fc5044cb1e00ccb33c0e7b3aa80e16c51e6ce18",
+  "services/mercury-lightning-shadow/lightning_shadow/data.py": "0bcc1ce3766386f38b10e1955b16f6eee3de846ae4ecf695276218827c921ca4",
+  "services/mercury-lightning-shadow/lightning_shadow/engine.py": "bb9585d7b499bbd88c1322f147742bfaac4d10012e4bf91872d79c48768a9319",
+  "services/mercury-lightning-shadow/lightning_shadow/records.py": "a2ed4c3188334ff86da86f470b16eff53042f31c7b2883fe5d9dfd26a695f014",
+  "services/mercury-lightning-shadow/lightning_shadow/research.py": "50e21cc9e2bf074eb80d602af1b15f61782b51d6de13eb5d7e939b1958152c2f"
+ },
+ "day": "2026-12-25",
+ "files": {
+  "lightning/2026-12-25/ai-v2.json": "aae213a20e1e25a957b75e1fa6cac19ed6984a99e262206e0812bd2f57106b4e",
+  "lightning/2026-12-25/ai-v3.json": "f9af72d75f5dfe226737c3d75ba495d32055c8eb46c82e2f203fe698cb3e9682",
+  "lightning/2026-12-25/d1x.json": "2d57f1c0fc01cbc05778067cc8b12941e4d6468196fe6ecc974f8ea3e7272cb2",
+  "lightning/2026-12-25/mix.json": "2188280949c97dbeb2940452dd49005465606d293e9a69b2bb4dd66bd868bd81"
+ },
+ "run": {
+  "created_utc": "2026-12-26T07:20:41Z",
+  "dry_run": false,
+  "git_commit": "8304222a38591292d3e74f5826c356dc6d04341f",
+  "simulated_start": false
+ },
+ "service": "mercury-lightning-shadow",
+ "version": "v1"
+}
