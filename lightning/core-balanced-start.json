@@ -1,0 +1,21 @@
+{
+ "initial_usd": 10000.0,
+ "note": "Paper portfolio only: a candidate Mercury vault, valued with its research rule unchanged. It starts on the first US trading day on or after start_day.",
+ "parameters": {
+  "choice": "the overlay was chosen on 2005-10..2020-12 by Sharpe; weights fixed by design before the study",
+  "deviation": "BTC is Binance's daily close (00:00 UTC), as in the other AI lines; the research used Yahoo BTC-USD",
+  "overlay": "each asset held only above its own 200-day average, otherwise T-bills; checked weekly, reset monthly",
+  "profile": "Balanced",
+  "research": "research/mercury-core-index (PR #19)",
+  "tbill": 0.25,
+  "weights": {
+   "BTC": 0.05,
+   "GLD": 0.2,
+   "QQQ": 0.25,
+   "SPY": 0.25
+  }
+ },
+ "portfolio": "core-balanced",
+ "start_day": "2026-12-27",
+ "warmup_start": "2025-07-25"
+}

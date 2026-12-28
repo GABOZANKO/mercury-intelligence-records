@@ -1,0 +1,16 @@
+{
+ "initial_usd": 10000.0,
+ "note": "Paper portfolio only: a candidate Mercury vault, valued with its research rule unchanged. It starts on the first US trading day on or after start_day.",
+ "parameters": {
+  "choice": "chosen on 2005-10..2020-12 by Sharpe among fixed mixes, gold trend switches and oil & gas variants",
+  "rebalance": "monthly",
+  "research": "research/mercury-reserve (PR #18)",
+  "tbill": 0.75,
+  "weights": {
+   "GLD": 0.25
+  }
+ },
+ "portfolio": "hard-reserve",
+ "start_day": "2026-12-27",
+ "warmup_start": "2025-07-25"
+}

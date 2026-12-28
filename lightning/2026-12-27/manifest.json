@@ -1,0 +1,38 @@
+{
+ "code": {
+  "research/mercury-core-index/core.py": "052aa6462cbe371692a9c11f94503bf6c976e230abb0f9ce3a1f062a0bedb2ec",
+  "research/mercury-lightning-ai/ai.py": "793503e0119e4620b97ed48df03d36bc3a5b40bfe83c356a6c29eb35e9f13960",
+  "research/mercury-lightning/lightning.py": "430e1aeb59ae29d2a8eab3bd21fbbcbf7f588d4c23b0c1b4d50209c8d192140c",
+  "research/mercury-lightning/prep.py": "4a74ec45b5713dc08b982c2dd55c47fa908aa606c8a37fd671213cc69a027bcf",
+  "research/mercury-lightning/rules.py": "1b3e41b1d8dfad5a08dc4b2658bde96124729b942245cf465fa1a937951798a7",
+  "research/mercury-reserve/reserve.py": "b7339ad2765b85419356ea041d65b91f13af7de0161cbfb08303b438137b9d9f",
+  "services/mercury-lightning-shadow/lightning_shadow/__init__.py": "fa309677b4e7f43230cba5105e7c4befd0180fa77889b46c28eac7882fa54e91",
+  "services/mercury-lightning-shadow/lightning_shadow/__main__.py": "1db6261a7479c2417cd7ecb80f9c7228098767e608e702e17be1ee06ffd1c897",
+  "services/mercury-lightning-shadow/lightning_shadow/config.py": "fd3cb6c41690620658f51efb6e895b2c4ac169888e7bf51eeb8583e70e0d455d",
+  "services/mercury-lightning-shadow/lightning_shadow/data.py": "440f83fcb115cab93cd72b6f21213926312a5c5bde26aa76f820271319c42f05",
+  "services/mercury-lightning-shadow/lightning_shadow/engine.py": "f26dcf5703ce6375937bf95f06e902ce0eb0dddfd4c9a87d58edb3e0db3cad04",
+  "services/mercury-lightning-shadow/lightning_shadow/records.py": "a2ed4c3188334ff86da86f470b16eff53042f31c7b2883fe5d9dfd26a695f014",
+  "services/mercury-lightning-shadow/lightning_shadow/research.py": "ae269beb4ca4d6513c832c2ae930fc28df2fe6e87babbd30476032862cc990ee",
+  "services/mercury-lightning-shadow/lightning_shadow/uscal.py": "c51ebaea2b608fb103b4291cbe08f3da2c2441468be5c900c6385644b6c5c946"
+ },
+ "day": "2026-12-27",
+ "files": {
+  "lightning/2026-12-27/ai-v2.json": "efa323f96af4aad39088b5d80be6ecf2c0a03b860894e706f4766d439e295243",
+  "lightning/2026-12-27/ai-v3.json": "f4b95a9d99ba176e82819fe131df3cba0a3a069cf94e82dbf416a6ef576d0191",
+  "lightning/2026-12-27/core-balanced.json": "5fb7af10cdabb525496f36fcfa34cf2d9a297e75d3ce29ed5393ec9c2fb5a672",
+  "lightning/2026-12-27/d1x.json": "86c6b5828279e99cbf7990f1dcd78dccb8364962e21fcf0e9a9599cc0d495ade",
+  "lightning/2026-12-27/hard-reserve.json": "2be35384c46b8e30e08528a518ca7ae02e59b1016d2de10cb7d1ff5f4a9b9e55",
+  "lightning/2026-12-27/mix.json": "c0ea04c7042bc52f2821c0939d0021c145fd5ecc6a8dd814501a113c0ac48838",
+  "lightning/core-balanced-start.json": "8013a5e9e252bd3ba0c6f7407ec214de8f07356e4606fd7a98b5af5a519b9690",
+  "lightning/hard-reserve-start.json": "8b800c8de93c9c912b4c0447746ec15d90ce33edca2fb20626082afebeabc5b2",
+  "lightning/weekly/2026-W52.md": "13378ddb9a093dd01c46b00169d7bad55e58e9c78761edc5ad2a015b93e3ad22"
+ },
+ "run": {
+  "created_utc": "2026-12-28T08:11:38Z",
+  "dry_run": false,
+  "git_commit": "15ab5f6e83a99cdefc31e14253df4bd54f669cbe",
+  "simulated_start": false
+ },
+ "service": "mercury-lightning-shadow",
+ "version": "v1"
+}
