@@ -1,0 +1,104 @@
+{
+  "decision_date": "2026-12-29",
+  "out": "records/2026-12-29",
+  "params": {
+    "model_id_hex": "6d6572637572792d696e74656c2d763100000000000000000000000000000000",
+    "model_version": 1,
+    "decision_day": 20816,
+    "data_as_of": 1798502400,
+    "mode": "shadow",
+    "layer_targets": {
+      "reserve_bps": 2000,
+      "income_bps": 3927,
+      "systematic_bps": 2000,
+      "gold_bps": 1000,
+      "bitcoin_bps": 573,
+      "frontier_bps": 500
+    },
+    "carry_targets": {
+      "btc_bps": 0,
+      "eth_bps": 0,
+      "sol_bps": 1231
+    },
+    "inputs_hash": "ec287cc50bbe62ebbf3db4dc4e0eb45c2254a873600db4f2314f365601c02ffc",
+    "rationale_hash": "61f486bebcf4a888f5888e7f58b7565ceb43ad79923db4c4543ff05947fbb0bf"
+  },
+  "bands_ok": true,
+  "paper": [
+    {
+      "day": "2026-12-24",
+      "status": "decision",
+      "ret": 0.0032452499653037995,
+      "nav": 0.9539457785919137,
+      "tbill_nav": 1.0050700656542286,
+      "drawdown_bps": 484,
+      "sleeve_nav": 1.0048864197453289,
+      "sleeve_drawdown_bps": 0
+    },
+    {
+      "day": "2026-12-25",
+      "status": "decision",
+      "ret": 0.0009570873204372381,
+      "nav": 0.9548587880009886,
+      "tbill_nav": 1.0051840653822235,
+      "drawdown_bps": 475,
+      "sleeve_nav": 1.005116151253983,
+      "sleeve_drawdown_bps": 0
+    },
+    {
+      "day": "2026-12-26",
+      "status": "decision",
+      "ret": -0.0004704501333086855,
+      "nav": 0.9544095745568825,
+      "tbill_nav": 1.0052980780405985,
+      "drawdown_bps": 480,
+      "sleeve_nav": 1.0052918475299863,
+      "sleeve_drawdown_bps": 0
+    },
+    {
+      "day": "2026-12-27",
+      "status": "decision",
+      "ret": -0.0004760045127238228,
+      "nav": 0.9539552712924066,
+      "tbill_nav": 1.0054121036308201,
+      "drawdown_bps": 484,
+      "sleeve_nav": 1.005471630033743,
+      "sleeve_drawdown_bps": 0
+    },
+    {
+      "day": "2026-12-28",
+      "status": "decision",
+      "ret": -0.0006193114872304239,
+      "nav": 0.9533644758345913,
+      "tbill_nav": 1.005526693065097,
+      "drawdown_bps": 490,
+      "sleeve_nav": 1.0055297223370132,
+      "sleeve_drawdown_bps": 0
+    }
+  ],
+  "snapshot": {
+    "snapshot_id": 20815,
+    "metric_data_mask": 47,
+    "nav_per_share": 953364,
+    "benchmark_return_bps": 55,
+    "high_watermark": 1002485,
+    "current_drawdown_bps": 0,
+    "liquidity_coverage_bps": 0,
+    "turnover_used_bps": 0,
+    "volatility_bps": 0,
+    "capacity_utilization_bps": 0,
+    "return_source_count": 0
+  },
+  "snapshot_result": {
+    "status": "recorded",
+    "signature": "8x5WzeGNrgk59Ujxg9z1AcXwksyXWDRPyTFxJecuGNrNVwgagvZTAvu4FUbRkhnfbLLt9CAtczrDFoam4WjBrvD",
+    "snapshot": "GgA9kR5eTAuh2QA89oaPYUMijNCLydS6BW7234H4FbSn",
+    "provenance": "GbMb9McmsMC5hoMPSsPXL4H8v3Bv5qE6UdGKFJekJRwa"
+  },
+  "publish_result": {
+    "status": "published",
+    "signature": "5tinKeKETug8Jpj4HABtASMyES917mYqpzBanExVbEwBLbGRu2mWZXGedPb9BRXWBezYr7oHYPzb5RxDGWycLwaC",
+    "decision": "6SBc6YVUpsR8YTXeh4jGB2GLR8vjtWQQ84QsKYgF16Mn"
+  },
+  "status": "published"
+}
