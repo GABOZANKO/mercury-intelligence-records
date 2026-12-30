@@ -1,0 +1,35 @@
+{
+ "code": {
+  "research/mercury-core-index/core.py": "052aa6462cbe371692a9c11f94503bf6c976e230abb0f9ce3a1f062a0bedb2ec",
+  "research/mercury-lightning-ai/ai.py": "793503e0119e4620b97ed48df03d36bc3a5b40bfe83c356a6c29eb35e9f13960",
+  "research/mercury-lightning/lightning.py": "430e1aeb59ae29d2a8eab3bd21fbbcbf7f588d4c23b0c1b4d50209c8d192140c",
+  "research/mercury-lightning/prep.py": "4a74ec45b5713dc08b982c2dd55c47fa908aa606c8a37fd671213cc69a027bcf",
+  "research/mercury-lightning/rules.py": "1b3e41b1d8dfad5a08dc4b2658bde96124729b942245cf465fa1a937951798a7",
+  "research/mercury-reserve/reserve.py": "b7339ad2765b85419356ea041d65b91f13af7de0161cbfb08303b438137b9d9f",
+  "services/mercury-lightning-shadow/lightning_shadow/__init__.py": "fa309677b4e7f43230cba5105e7c4befd0180fa77889b46c28eac7882fa54e91",
+  "services/mercury-lightning-shadow/lightning_shadow/__main__.py": "1db6261a7479c2417cd7ecb80f9c7228098767e608e702e17be1ee06ffd1c897",
+  "services/mercury-lightning-shadow/lightning_shadow/config.py": "fd3cb6c41690620658f51efb6e895b2c4ac169888e7bf51eeb8583e70e0d455d",
+  "services/mercury-lightning-shadow/lightning_shadow/data.py": "440f83fcb115cab93cd72b6f21213926312a5c5bde26aa76f820271319c42f05",
+  "services/mercury-lightning-shadow/lightning_shadow/engine.py": "f26dcf5703ce6375937bf95f06e902ce0eb0dddfd4c9a87d58edb3e0db3cad04",
+  "services/mercury-lightning-shadow/lightning_shadow/records.py": "a2ed4c3188334ff86da86f470b16eff53042f31c7b2883fe5d9dfd26a695f014",
+  "services/mercury-lightning-shadow/lightning_shadow/research.py": "ae269beb4ca4d6513c832c2ae930fc28df2fe6e87babbd30476032862cc990ee",
+  "services/mercury-lightning-shadow/lightning_shadow/uscal.py": "c51ebaea2b608fb103b4291cbe08f3da2c2441468be5c900c6385644b6c5c946"
+ },
+ "day": "2026-12-29",
+ "files": {
+  "lightning/2026-12-29/ai-v2.json": "fc42df0c133690a0c0f64e2bb80f1e944437808309a77269e9675ae22d1b1fa2",
+  "lightning/2026-12-29/ai-v3.json": "8c57c6db600308d5d7c7806a5269fd53ae8bc196e58cb9e5574fc02eac96014b",
+  "lightning/2026-12-29/core-balanced.json": "fba58b316e6e85e2aba4635ec25d90172a5a0c07bc2260be3c879cd86964063e",
+  "lightning/2026-12-29/d1x.json": "ac9a1bf68afdb2e3ae508301a2af5b41e641d35aeb75f446d2aac91fdd6cb094",
+  "lightning/2026-12-29/hard-reserve.json": "c1b2fd9e412756b3cc56ae7e05202c169f04693b065d22217013bd0e7603b2f3",
+  "lightning/2026-12-29/mix.json": "75c1d88d8f4e99b398b673671179384f78e0a8f679c36513d3cc5336cc651fcc"
+ },
+ "run": {
+  "created_utc": "2026-12-30T07:57:53Z",
+  "dry_run": false,
+  "git_commit": "9e18615bdea985833f8ccd24f092c9af669839da",
+  "simulated_start": false
+ },
+ "service": "mercury-lightning-shadow",
+ "version": "v1"
+}
