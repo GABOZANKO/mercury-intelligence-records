@@ -1,0 +1,107 @@
+{
+ "as_of": "2026-12-30",
+ "cash_usd": 0.0,
+ "costs_usd_today": 0.0,
+ "data_sources": {
+  "funding": "Binance USDT-M fundingRate (fapi.binance.com), OKX funding-rate-history only for logged gaps",
+  "prices": "Binance spot daily klines (api.binance.com), OKX 1Dutc candles only for logged missing days of BTC/ETH/SOL",
+  "tbill": "FRED DTB3 (3-month T-bill), latest published value carried to later days as in the research; if FRED fails, the cached DTB3 values, then the US Treasury 13-week bill rate (same bank-discount basis) for days after the cache, each logged in fallbacks_used"
+ },
+ "day_return": -0.03348364,
+ "fallbacks_used": [],
+ "forced_exits_today": [],
+ "funding_paid_usd_today": -2.9324,
+ "initial_usd": 10000.0,
+ "inputs": {
+  "BTC": {
+   "close": 49999.98,
+   "funding_payments": 3,
+   "funding_rate_sum": 0.0002606,
+   "high": 50150.0,
+   "low": 47703.3,
+   "open": 48074.97,
+   "source": "binance",
+   "trend_average_50d": 54073.0066
+  },
+  "ETH": {
+   "close": 1596.18,
+   "funding_payments": 3,
+   "funding_rate_sum": 0.00027185,
+   "high": 1603.3,
+   "low": 1533.89,
+   "open": 1537.76,
+   "source": "binance",
+   "trend_average_50d": 1606.0486
+  },
+  "SOL": {
+   "close": 60.4,
+   "funding_payments": 3,
+   "funding_rate_sum": 0.0003,
+   "high": 60.92,
+   "low": 58.47,
+   "open": 59.36,
+   "source": "binance",
+   "trend_average_50d": 65.1196
+  }
+ },
+ "liquidations_today": [],
+ "name": "Lightning D 1x",
+ "nav_usd": 9402.6,
+ "next_signal": {
+  "decided_from_closes_through": "2026-12-30",
+  "fills_at_close_of": "2026-12-30",
+  "state": "short",
+  "target_weights": {
+   "BTC": -0.333333,
+   "ETH": -0.333333,
+   "SOL": -0.333333
+  }
+ },
+ "portfolio": "d1x",
+ "positions": [
+  {
+   "coin": "BTC",
+   "kind": "perp",
+   "margin_usd": 3155.5,
+   "notional_usd": -3505.89,
+   "price": 49999.98,
+   "side": "short",
+   "units": -0.0701178913
+  },
+  {
+   "coin": "ETH",
+   "kind": "perp",
+   "margin_usd": 2981.71,
+   "notional_usd": -3678.68,
+   "price": 1596.18,
+   "side": "short",
+   "units": -2.3046761903
+  },
+  {
+   "coin": "SOL",
+   "kind": "perp",
+   "margin_usd": 3265.4,
+   "notional_usd": -3395.83,
+   "price": 60.4,
+   "side": "short",
+   "units": -56.2224100686
+  }
+ ],
+ "reasons": [],
+ "rules": {
+  "coins": [
+   "BTC",
+   "ETH",
+   "SOL"
+  ],
+  "costs": "0.1% fee + slippage (BTC/ETH 0.1%) per side; real funding paid/received; liquidation at 1% maintenance on the day's high/low",
+  "leverage": 1.0,
+  "research": "research/mercury-lightning (PR #11), variant D two-way trend",
+  "schedule": "daily",
+  "trend_average_days": 50
+ },
+ "since_start_return": -0.05974,
+ "start_day": "2026-12-07",
+ "status": "ok",
+ "trade_today": null
+}
