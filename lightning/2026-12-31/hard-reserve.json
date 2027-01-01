@@ -1,0 +1,52 @@
+{
+ "as_of": "2026-12-31",
+ "cash_usd": 7504.37,
+ "costs_usd_today": 0.0,
+ "data_sources": {
+  "crypto": "Binance spot daily close (00:00 UTC)",
+  "funds": "Yahoo Finance chart API (adjusted close; unofficial)",
+  "tbill": "FRED DTB3 (3-month T-bill), latest published value carried to later days as in the research; if FRED fails, the cached DTB3 values, then the US Treasury 13-week bill rate (same bank-discount basis) for days after the cache, each logged in fallbacks_used"
+ },
+ "day_return": 0.00364013,
+ "fallbacks_used": [],
+ "initial_usd": 10000.0,
+ "inputs": {
+  "first_trading_day": "2026-12-28",
+  "tbill_pct": 4.32
+ },
+ "name": "Mercury Hard Reserve (25% gold / 75% T-bills)",
+ "nav_usd": 9988.67,
+ "next_signal": {
+  "decided_from_closes_through": "2026-12-31",
+  "state": "hold",
+  "target_weights": {
+   "GLD": 0.25
+  }
+ },
+ "portfolio": "hard-reserve",
+ "positions": [
+  {
+   "asset": "GLD",
+   "price_adjusted": 326.880005,
+   "units": 7.6000359472,
+   "value_usd": 2484.3,
+   "weight": 0.248712
+  }
+ ],
+ "reasons": [],
+ "rules": {
+  "choice": "chosen on 2005-10..2020-12 by Sharpe among fixed mixes, gold trend switches and oil & gas variants",
+  "costs": "0.10% per side for funds, 0.2% for BTC (the research's costs)",
+  "rebalance": "monthly",
+  "research": "research/mercury-reserve (PR #18)",
+  "tbill": 0.75,
+  "timing": "signals from closes through the previous trading day, filled at today's close",
+  "weights": {
+   "GLD": 0.25
+  }
+ },
+ "since_start_return": -0.00113348,
+ "start_day": "2026-12-27",
+ "status": "ok",
+ "trade_today": null
+}
