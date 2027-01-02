@@ -1,0 +1,28 @@
+{
+ "as_of": "2027-01-01",
+ "data_sources": {
+  "crypto": "Binance spot daily close (00:00 UTC)",
+  "funds": "Yahoo Finance chart API (adjusted close; unofficial)",
+  "tbill": "FRED DTB3 (3-month T-bill), latest published value carried to later days as in the research; if FRED fails, the cached DTB3 values, then the US Treasury 13-week bill rate (same bank-discount basis) for days after the cache, each logged in fallbacks_used"
+ },
+ "fallbacks_used": [],
+ "initial_usd": 10000.0,
+ "name": "Mercury Hard Reserve (25% gold / 75% T-bills)",
+ "portfolio": "hard-reserve",
+ "reasons": [
+  "no US trading session on 2027-01-01 (New Year's Day)"
+ ],
+ "rules": {
+  "choice": "chosen on 2005-10..2020-12 by Sharpe among fixed mixes, gold trend switches and oil & gas variants",
+  "costs": "0.10% per side for funds, 0.2% for BTC (the research's costs)",
+  "rebalance": "monthly",
+  "research": "research/mercury-reserve (PR #18)",
+  "tbill": 0.75,
+  "timing": "signals from closes through the previous trading day, filled at today's close",
+  "weights": {
+   "GLD": 0.25
+  }
+ },
+ "start_day": "2026-12-27",
+ "status": "market_closed"
+}

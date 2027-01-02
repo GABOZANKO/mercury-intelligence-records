@@ -1,0 +1,33 @@
+{
+ "as_of": "2027-01-01",
+ "data_sources": {
+  "crypto": "Binance spot daily close (00:00 UTC)",
+  "funds": "Yahoo Finance chart API (adjusted close; unofficial)",
+  "tbill": "FRED DTB3 (3-month T-bill), latest published value carried to later days as in the research; if FRED fails, the cached DTB3 values, then the US Treasury 13-week bill rate (same bank-discount basis) for days after the cache, each logged in fallbacks_used"
+ },
+ "fallbacks_used": [],
+ "initial_usd": 10000.0,
+ "name": "Mercury Core Index, Balanced (200-day trend overlay)",
+ "portfolio": "core-balanced",
+ "reasons": [
+  "no US trading session on 2027-01-01 (New Year's Day)"
+ ],
+ "rules": {
+  "choice": "the overlay was chosen on 2005-10..2020-12 by Sharpe; weights fixed by design before the study",
+  "costs": "0.10% per side for funds, 0.2% for BTC (the research's costs)",
+  "deviation": "BTC is Binance's daily close (00:00 UTC), as in the other AI lines; the research used Yahoo BTC-USD",
+  "overlay": "each asset held only above its own 200-day average, otherwise T-bills; checked weekly, reset monthly",
+  "profile": "Balanced",
+  "research": "research/mercury-core-index (PR #19)",
+  "tbill": 0.25,
+  "timing": "signals from closes through the previous trading day, filled at today's close",
+  "weights": {
+   "BTC": 0.05,
+   "GLD": 0.2,
+   "QQQ": 0.25,
+   "SPY": 0.25
+  }
+ },
+ "start_day": "2026-12-27",
+ "status": "market_closed"
+}
